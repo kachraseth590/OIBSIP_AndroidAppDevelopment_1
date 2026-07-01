@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="primary">#6C63FF</color>
+    <color name="primary_dark">#4B44CC</color>
+    <color name="primary_light">#9D97FF</color>
+    <color name="accent">#00D4AA</color>
+    <color name="accent_dark">#00A884</color>
+
+    <!-- Background Colors -->
+    <color name="bg_dark">#0F0E17</color>
+    <color name="bg_card">#1C1B2E</color>
+    <color name="bg_surface">#252440</color>
+    <color name="bg_input">#2E2C4A</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A8A6C8</color>
+    <color name="text_hint">#6B6990</color>
+    <color name="text_accent">#00D4AA</color>
+
+    <!-- Category Colors -->
+    <color name="color_length">#FF6584</color>
+    <color name="color_weight">#FFB347</color>
+    <color name="color_temperature">#6C63FF</color>
+
+    <!-- Utility -->
+    <color name="divider">#2E2C4A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+    <color name="ripple">#336C63FF</color>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Unit Converter</string>
+    <string name="app_tagline">Convert anything, instantly</string>
+
+    <!-- Categories -->
+    <string name="category_length">Length</string>
+    <string name="category_weight">Weight</string>
+    <string name="category_temperature">Temperature</string>
+
+    <!-- Labels -->
+    <string name="enter_value">Enter value</string>
+    <string name="from_unit">From</string>
+    <string name="to_unit">To</string>
+    <string name="result">Result</string>
+    <string name="convert">Convert</string>
+    <string name="swap">Swap Units</string>
+    <string name="clear">Clear</string>
+    <string name="invalid_input">Please enter a valid number</string>
+
+    <!-- Units - Length -->
+    <string name="unit_mm">Millimeter (mm)</string>
+    <string name="unit_cm">Centimeter (cm)</string>
+    <string name="unit_m">Meter (m)</string>
+    <string name="unit_km">Kilometer (km)</string>
+    <string name="unit_inch">Inch (in)</string>
+    <string name="unit_ft">Foot (ft)</string>
+    <string name="unit_yard">Yard (yd)</string>
+    <string name="unit_mile">Mile (mi)</string>
+
+    <!-- Units - Weight -->
+    <string name="unit_mg">Milligram (mg)</string>
+    <string name="unit_g">Gram (g)</string>
+    <string name="unit_kg">Kilogram (kg)</string>
+    <string name="unit_ton">Metric Ton (t)</string>
+    <string name="unit_oz">Ounce (oz)</string>
+    <string name="unit_lb">Pound (lb)</string>
+
+    <!-- Units - Temperature -->
+    <string name="unit_celsius">Celsius (°C)</string>
+    <string name="unit_fahrenheit">Fahrenheit (°F)</string>
+    <string name="unit_kelvin">Kelvin (K)</string>
+</resources>
