@@ -4,12 +4,6 @@ A clean, beautiful Android unit converter app built with **Java** and **XML**, f
 
 ---
 
-## Screenshots
-
-> Add your screenshots here after building the app.
-
----
-
 ## Features
 
 - ✅ **3 Conversion Categories** — Length, Weight, Temperature
